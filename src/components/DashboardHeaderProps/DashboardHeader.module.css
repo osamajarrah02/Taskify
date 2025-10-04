@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px; /* standard Ant Design header height */
+  padding: 0 1rem;
+  background-color: #ffffff; /* light mode background */
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  z-index: 100;
+  color: #111; /* light mode text */
+  width: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark {
+  background-color: var(--left-Big); /* dark mode background */
+  color: var(--card-Body); /* dark mode text */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem;
+  }
+}

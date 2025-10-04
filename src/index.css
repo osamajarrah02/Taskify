@@ -1,0 +1,163 @@
+/* =========================
+   GLOBAL RESET
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* prevent horizontal scroll issues */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* Ensure sections (Hero, Card, etc.) can expand full width */
+section {
+  width: 100%;
+  max-width: 100vw;
+  display: block;
+}
+
+/* Anchor reset */
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+/* =========================
+   LIGHT THEME (Modern)
+   ========================= */
+:root {
+  --bg: #fefefe;
+  --bg-secondary: #f8f9fa;
+  --text: #1c1c1e;
+  --text-secondary: #6c6c70;
+  --link: #0a84ff;
+  --primary: #0a84ff;
+  --primary-hover: #0066cc;
+  --border: #e2e2e2;
+
+  --bg-navbar: rgba(255, 255, 255, 0.95);
+  --bg-navbar-scrolled: rgba(255, 255, 255, 0.95);
+  --bg-mobile-menu: #ffffff;
+  --search-box: #f0f2f5;
+  --icon: #1c1c1e;
+  --dropdown-bg: #ffffff;
+  --dropdown-hover: rgba(0, 132, 255, 0.05);
+
+  --bg-hero-section: linear-gradient(135deg, #ffffff, #e0e5ff);
+  --hero-button: #0a84ff;
+  --hero-color: #000000;
+  --hero-color-subtitle: #000000;
+  --scroll-border-bottom: #000000;
+  --scroll-border-right: #000000;
+
+  --bg-card-section: #ffffff;
+  --section-Title: #1c1c1e;
+  --bg-card: #ffffff;
+  --bg-feature-Section: #f8f9fa;
+
+  --left-Big: #f5f5f5;
+  --lef-tHeader-h2: #1c1c1e;
+  --bg-pill: #e0e5ff;
+  --text-pill: #0a84ff;
+  --bg-active-Pill: linear-gradient(90deg, #0a84ff, #0066cc);
+  --active-Pill: #ffffff;
+  --big-number: #0a84ff;
+
+  --bg-left-Buttons: #0a84ff;
+  --left-Buttons: #ffffff;
+  --long-Text: #1c1c1e;
+
+  --card-bg: #ffffff;
+  --card-Title: #1c1c1e;
+  --cardBody: #4b4b4b;
+  --stat-Number: #0a84ff;
+
+  --collab-Section: linear-gradient(135deg, #f8f9fa, #e0e5ff);
+  --section-boarder: #d0d0d0;
+  --section-boarder-box-shadow: 0 8px 20px rgba(0, 0, 0, 0.575);
+  --section-boarder-border-image: linear-gradient(90deg, #0a84ff, #66b3ff) 1;
+
+  --Code-Section-Title-background: linear-gradient(90deg, #ff7edb, #213a44);
+  --description-color: #4a4a57;
+  --Code-Preview-background: rgba(104, 104, 104, 0.05);
+  --Code-Preview-color-pre: #005847;
+}
+
+/* =========================
+   DARK THEME (Modern)
+   ========================= */
+body.dark-mode {
+  --bg: #121212;
+  --bg-secondary: #1e1e1e;
+  --text: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --link: #0a84ff;
+  --primary: #0a84ff;
+  --primary-hover: #0066cc;
+  --border: #2a2a2a;
+
+  --bg-navbar: rgba(18, 18, 18, 0.95);
+  --bg-navbar-scrolled: rgba(18, 18, 18, 0.95);
+  --bg-mobile-menu: #1b1b1b;
+  --search-box: #2c2c2c;
+  --icon: #e0e0e0;
+  --dropdown-bg: #1e1e1e;
+  --dropdown-hover: rgba(10, 132, 255, 0.1);
+
+  --bg-hero-section: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+  --hero-button: #0a84ff;
+  --hero-color: white;
+  --hero-color-subtitle: #eaeaea;
+  --scroll-border-bottom: #444444;
+  --scroll-border-right: #444444;
+
+  --bg-card-section: #1e1e1e;
+  --section-Title: #cccccc;
+  --bg-card: #2a2a2a;
+  --bg-feature-Section: #1e1e1e;
+
+  --left-Big: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.01)
+  );
+  --lef-tHeader-h2: #cccccc;
+  --bg-pill: #2a2a2a;
+  --text-pill: #0a84ff;
+  --bg-active-Pill: linear-gradient(90deg, #0a84ff, #0055aa);
+  --active-Pill: #0a84ff;
+  --big-number: #0a84ff;
+
+  --bg-left-Buttons: #0a84ff;
+  --left-Buttons: #ffffff;
+  --long-Text: #e0e0e0;
+
+  --card-bg: #2a2a2a;
+  --card-Title: #e0e0e0;
+  --card-Body: #a0a0a0;
+  --stat-Number: #0a84ff;
+
+  --collab-Section: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+  --section-boarder: #555555;
+  --section-boarder-box-shadow: 0 8px 20px rgba(255, 255, 255, 0.4);
+  --section-boarder-border-image: linear-gradient(90deg, #0a84ff, #66b3ff) 1;
+
+  --Code-Section-Title-background: linear-gradient(90deg, #ff7edb, #7edbff);
+  --description-color: #dcdcff;
+  --Code-Preview-background: rgba(255, 255, 255, 0.05);
+  --Code-Preview-color-pre: #00ffcc;
+}

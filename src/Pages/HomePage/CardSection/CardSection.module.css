@@ -1,0 +1,118 @@
+/* ==========================
+   Next Section
+   ========================== */
+.nextSection {
+  min-height: 100vh;
+  background: var(--bg-card-section);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(2rem, 5vw, 4rem) 1.5rem; /* responsive padding */
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sectionTitle {
+  font-size: clamp(1.8rem, 4vw, 2.5rem); /* scales across devices */
+  font-weight: bold;
+  margin-bottom: 2.5rem;
+  color: var(--section-Title);
+  animation: fadeInUp 1s ease-in-out;
+  line-height: 1.2;
+}
+
+/* Card Container */
+.cardContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px; /* slightly wider for larger screens */
+  padding: 0 1rem; /* prevents touching edges */
+  box-sizing: border-box;
+}
+
+/* Card Styles */
+.card {
+  background: var(--bg-card);
+  padding: clamp(1.5rem, 2vw, 2rem);
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Content */
+.card h3 {
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  margin-bottom: 1rem;
+  color: var(--section-Title);
+}
+
+.card p {
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  color: var(--section-Title);
+  line-height: 1.6;
+}
+
+/* ==========================
+   Animations
+   ========================== */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #2ecc71, 0 0 20px #2ecc71, 0 0 30px #27ae60;
+  }
+  to {
+    text-shadow: 0 0 20px #00ffcc, 0 0 30px #2ecc71, 0 0 40px #16a085;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================
+   Responsive Fixes
+   ========================== */
+@media (max-width: 768px) {
+  .sectionTitle {
+    margin-bottom: 2rem;
+  }
+  .cardContainer {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nextSection {
+    padding: 2rem 1rem;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+}

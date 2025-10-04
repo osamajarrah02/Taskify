@@ -1,0 +1,68 @@
+/* Sidebar base */
+.sidebar {
+  background: #ffffff; /* light mode */
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode sidebar */
+.darkSidebar {
+  background: var(--left-Big) !important;
+  color: var(--left-Big);
+}
+
+/* Logo wrapper */
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.darkSidebar .logoWrapper {
+  background: var(--left-Big);
+}
+
+/* Theme toggle */
+.themeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.darkSidebar .themeToggle {
+  color: #ffffff;
+}
+
+/* Collapse arrow */
+.toggleArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.darkSidebar .toggleArrow {
+  color: #ffffff;
+}
+
+/* Layout dark wrapper */
+.darkLayout {
+  background-color: var(--left-Big);
+}
+
+/* Content dark wrapper */
+.darkContent {
+  background-color: var(--left-Big);
+  color: #ffffff;
+}

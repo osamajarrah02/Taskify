@@ -1,0 +1,99 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* full screen height */
+  width: 100%; /* no horizontal overflow */
+  background: var(--bg-hero-section);
+  color: var(--hero-color);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  /* remove border-radius for full-width hero */
+  border-radius: 0;
+}
+
+.heroContent {
+  max-width: 800px;
+  padding: 0 1.5rem; /* padding for small screens */
+  animation: fadeInUp 1.5s ease-in-out;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 4rem); /* responsive font size */
+  font-weight: bold;
+  margin-bottom: 1rem;
+  animation: glow 3s infinite alternate;
+}
+
+.subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  margin-bottom: 2rem;
+  color: var(--hero-color-subtitle);
+  animation: fadeIn 2s ease-in-out;
+}
+
+.heroButton {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  background: var(--hero-button);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0 4px 15px rgba(46, 204, 113, 0.4);
+}
+
+.heroButton:hover {
+  background: white;
+  color: var(--primary-color);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Scroll down arrow */
+.scrollDown {
+  position: absolute;
+  bottom: 30px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.scrollDown span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-bottom: 2px solid var(--scroll-border-bottom);
+  border-right: 2px solid var(--scroll-border-right);
+  transform: rotate(45deg);
+  margin: -3px;
+  animation: scrollArrow 1.5s infinite;
+}
+
+.scrollDown span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.scrollDown span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes scrollArrow {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translate(-5px, -5px);
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(45deg) translate(0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+}
